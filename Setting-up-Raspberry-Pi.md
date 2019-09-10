@@ -54,5 +54,5 @@ Instructions on setting up your raspberry pi for this project.
   - **_Servo and PCA9685_** (included in Sunfounder_PCA9685 folder) 
     - Simply clone or download the files on this repository onto your Raspberry Pi
   - **_OpenCV 4_**:
-    - Click [here](https://bit.ly/2lNyVVd) for a guide to install OpenCV 4 on your Raspberry Pi
+    - Click [here](https://github.com/alexoliveira21/autonomour-rc-car/wiki/Installing-OpenCV-4-on-Raspberry) for a guide to install OpenCV 4 on your Raspberry Pi
   
