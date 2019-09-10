@@ -133,6 +133,7 @@ Below is a detailed description on how to install OpenCV 4 on your Raspberry Pi.
     make -j4
     ```
     -  If you have compile errors or your Raspberry Pi hangs/freezes you can try without the -j4  switch which can eliminate race conditions.
+    - The last few percent may seem to stall forever, be patient. If it is stuck on a certain percentage for over 2 hours, you can hit Control C and rerun the make -j4 command.
     - make sure it compiled with no errors
   - Install OpenCV:
     ```
