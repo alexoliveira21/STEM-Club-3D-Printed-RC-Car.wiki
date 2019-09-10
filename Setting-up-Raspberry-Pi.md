@@ -144,8 +144,26 @@ Instructions on setting up your raspberry pi for this project.
     ```
     pip install numpy
     ```
-  - 
-
-
+**CMake and compile OpenCV 4
+  - Navigate to open cv and make a build directory:
+    ```
+    cd ~/opencv
+    mkdir build
+    cd build
+    ```
+  - Run CMake to configure the build:
+    ```
+    cmake -D CMAKE_BUILD_TYPE=RELEASE \
+    -D CMAKE_INSTALL_PREFIX=/usr/local \
+    -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules \
+    -D ENABLE_NEON=ON \
+    -D ENABLE_VFPV3=ON \
+    -D BUILD_TESTS=OFF \
+    -D OPENCV_ENABLE_NONFREE=ON \
+    -D INSTALL_PYTHON_EXAMPLES=OFF \
+    -D BUILD_EXAMPLES=OFF ..
+    ```
+  - Your Output should look like this:
+ ![](https://www.pyimagesearch.com/wp-content/uploads/2018/08/install-opencv4-rpi-cmake.jpg)
 
 
