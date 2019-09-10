@@ -1,7 +1,7 @@
 ## Main Materials Used:
 - 3D printer (Ender 300) ~ $200
 - Digital Servo for steering (https://amzn.to/2UYHtJa) ~20
-- Brishless Motor (https://amzn.to/2klFfDj) ~ 30
+- Brushless Motor (https://amzn.to/2klFfDj) ~ 30
 - PCA9685 PWM Servo Driver (https://amzn.to/2konXp8) ~ $9
 - 30A ESC (https://amzn.to/2lCDsKk) ~ $15
 - Raspberry Pi 4: 4GB RAM (https://amzn.to/2ky3eis) ~ $80
