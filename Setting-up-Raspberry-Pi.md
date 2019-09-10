@@ -140,7 +140,7 @@ Instructions on setting up your raspberry pi for this project.
     workon cv
     ```
     - If successful you should see: `(cv) pi@raspberrypi:~ $`
-  - Install numpy if you haven't already:
+  - Install numpy in environment:
     ```
     pip install numpy
     ```
@@ -165,5 +165,26 @@ Instructions on setting up your raspberry pi for this project.
     ```
   - Your Output should look like this:
  ![](https://www.pyimagesearch.com/wp-content/uploads/2018/08/install-opencv4-rpi-cmake.jpg)
-
-
+  - Ensure that the Interpreter  points to the correct Python 3 binary and that numpy points to our NumPy package which is installed inside the virtual environment.
+**Increase swap space on raspberry so that it doesn't hang while compiling OpenCV**
+  - Open Swap file:
+    ```
+    sudo nano /etc/dphys-swapfile
+    ```
+  - Edit the CONF_SWAPSIZE variable:
+    ```
+    # CONF_SWAPSIZE=100
+    CONF_SWAPSIZE=2048
+    ```
+  - Restart the swap service
+    ```
+    sudo /etc/init.d/dphys-swapfile stop
+    sudo /etc/init.d/dphys-swapfile start
+    ```
+ **Compile OpenCV**
+  - Compile:
+    ```
+    make -j4
+    ```
+    -  If you have compile errors or your Raspberry Pi hangs/freezes you can try without the -j4  switch which can eliminate race conditions.
+    - make sure it compiled with no errors
