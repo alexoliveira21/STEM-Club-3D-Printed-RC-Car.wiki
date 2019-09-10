@@ -91,7 +91,7 @@ Instructions on setting up your raspberry pi for this project.
     sudo apt-get install libatlas-base-dev gfortran
     sudo apt-get install python3-dev
     ```
-**Download OpenCV     
+**Download OpenCV**     
   - Download OpenCV and OpenCV Contrib:
     ```
     cd ~
@@ -108,7 +108,7 @@ Instructions on setting up your raspberry pi for this project.
     mv opencv-4.0.0 opencv
     mv opencv_contrib-4.0.0 opencv_contrib
     ```
-**Setup Virtual Environment
+**Setup Virtual Environment**
   - Install Pip:
     ```
     wget https://bootstrap.pypa.io/get-pip.py
@@ -130,7 +130,7 @@ Instructions on setting up your raspberry pi for this project.
     ```
     source ~/.profile
     ```
-**Create an OpenCV environment:
+**Create an OpenCV environment:**
   - Create a virtual environment named cv:
     ```
     mkvirtualenv cv -p python3
