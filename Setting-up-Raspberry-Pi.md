@@ -144,7 +144,7 @@ Instructions on setting up your raspberry pi for this project.
     ```
     pip install numpy
     ```
-**CMake and compile OpenCV 4
+**CMake and compile OpenCV 4**
   - Navigate to open cv and make a build directory:
     ```
     cd ~/opencv
