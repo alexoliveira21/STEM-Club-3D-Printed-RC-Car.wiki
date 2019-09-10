@@ -188,3 +188,37 @@ Instructions on setting up your raspberry pi for this project.
     ```
     -  If you have compile errors or your Raspberry Pi hangs/freezes you can try without the -j4  switch which can eliminate race conditions.
     - make sure it compiled with no errors
+  - Install OpenCV:
+    ```
+    sudo make install
+    sudo ldconfig
+    ```
+  - Change the Swap File back to what it was:
+    ```
+    sudo nano /etc/dphys-swapfile
+    ```
+    ```
+    CONF_SWAPSIZE=100
+    # CONF_SWAPSIZE=2048
+    ```
+**_Link OpenCV to python virtual environment_**
+  - Create a symbolic link from the OpenCV install in the system site-packages  directory to our virtual environment:
+    ```
+    cd ~/.virtualenvs/cv/lib/python3.5/site-packages/
+    ln -s /usr/local/python/cv2/python-3.5/cv2.cpython-35m-arm-linux-gnueabihf.so cv2.so
+    cd ~
+    ```
+    - This step is **_CRITICAL_**. Using Tab complete is recommended
+**Test OpenCV**
+  - Test that everything works good by going to virtual environment and running python:
+    ```
+    workon cv
+    python 
+    ```
+  - Import cv2:
+    ```
+    import cv2
+    cv2.__version__
+    exit()
+    ```
+<h3>All Done! Congrats!</h3
